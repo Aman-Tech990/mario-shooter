@@ -133,7 +133,7 @@ function checkCollions() {
 }
 
 function redraw() {
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < 3; i++) {
         targets.push({
             x: getRandom(300, canvas.width - 50),
             y: getRandom(0, canvas.height - 50),
