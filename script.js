@@ -16,7 +16,7 @@ let score = 0;
 let targets = [];
 let bullets = [];
 const keys = {};
-let totalTime = 15;
+let totalTime = 20;
 let startTime = null;
 let gameOver = false;
 
